@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Chinni Janisha — AI-Native Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Chinni Janisha, an AI-Native Software Engineer at Frugal Testing. AI agents, FastAPI backends, AWS and DevOps projects with detailed case studies."
+    />
+    <meta name="author" content="Chinni Janisha" />
+    <meta name="theme-color" content="#08090d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Chinni Janisha — AI-Native Software Engineer" />
+    <meta
+      property="og:description"
+      content="Building intelligent systems: AI voice agents, LangGraph research agents, cloud-native apps and self-healing infrastructure."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Chinni Janisha — AI-Native Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Building intelligent systems: AI voice agents, LangGraph research agents, cloud-native apps and self-healing infrastructure."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Apply the saved / OS theme before first paint to prevent a flash of the wrong theme -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('theme')
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+          }
+          document.documentElement.dataset.theme = t
+          if (localStorage.getItem('motion') === 'off') document.documentElement.dataset.motion = 'off'
+          document.documentElement.style.colorScheme = t
+          var m = document.querySelector('meta[name="theme-color"]')
+          if (m) m.setAttribute('content', t === 'light' ? '#f6f5f1' : '#08090d')
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Chinni Janisha",
+        "jobTitle": "AI-Native Software Engineer",
+        "worksFor": { "@type": "Organization", "name": "Frugal Testing" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Lovely Professional University" },
+        "email": "mailto:janishachinni@gmail.com",
+        "sameAs": ["https://github.com/jani-sha04", "http://www.linkedin.com/in/janishachinni"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript. You can still reach Chinni Janisha at janishachinni@gmail.com.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
